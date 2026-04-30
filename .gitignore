@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & artifacts (do not commit generated files)
+data/raw/
+data/processed/
+models/
+
+# Notebooks (optional checkpoints)
+.ipynb_checkpoints/
+

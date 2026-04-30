@@ -1,0 +1,67 @@
+/* Dash automatically loads any CSS in dashboard/assets/ */
+
+:root{
+  --bg: #0b1220;
+  --card: rgba(255,255,255,0.85);
+  --card2: rgba(255,255,255,0.92);
+  --text: #0f172a;
+  --muted: #64748b;
+  --brand1: #2563eb;
+  --brand2: #7c3aed;
+  --shadow: 0 10px 30px rgba(2, 6, 23, 0.12);
+}
+
+body{
+  background: radial-gradient(1200px 600px at 10% 5%, rgba(37,99,235,0.18), transparent 55%),
+              radial-gradient(900px 500px at 90% 10%, rgba(124,58,237,0.16), transparent 55%),
+              linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.app-container{
+  max-width: 1200px !important;
+}
+
+.hero-card{
+  background: linear-gradient(135deg, rgba(37,99,235,0.10), rgba(124,58,237,0.10));
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.hero{
+  padding: 6px 4px;
+}
+
+.stat-card{
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.08);
+}
+
+.card-hover{
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.card-hover:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 14px 40px rgba(2, 6, 23, 0.14);
+}
+
+.btn-anim{
+  transition: transform .12s ease, filter .12s ease;
+}
+.btn-anim:hover{
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+
+.fade-in{
+  animation: fadeInUp .35s ease both;
+}
+
+@keyframes fadeInUp{
+  from{ opacity: 0; transform: translateY(10px); }
+  to{ opacity: 1; transform: translateY(0); }
+}
+
